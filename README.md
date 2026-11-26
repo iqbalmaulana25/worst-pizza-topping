@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> Introducing: wet socks. Baked at 450 degrees, they taste like regret and smell like a locker room. Kids eat free. Nobody does.
+> New on our pizza: wet socks. Baked at 450 degrees, they taste like regret and smell like a locker room. Kids eat free. Nobody does.
